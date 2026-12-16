@@ -1,0 +1,9 @@
+# Business Central AL compiled apps, symbols & caches
+*.app
+**/.alpackages/
+**/.alcache/
+**/.snapshots/
+
+# Developer-specific VS Code config (NEVER commit tenant GUID!)
+**/.vscode/launch.json
+**/.vscode/rad.json
