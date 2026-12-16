@@ -1,0 +1,32 @@
+{
+  "id": "9d149445-bd35-442c-9f2c-8f9ce95cb720",
+  "name": "BC Shipping Weight Validator",
+  "publisher": "Youchehou Ngouh",
+  "version": "1.0.0.0",
+  "brief": "Validates Sales Order outstanding gross weight against Shipping Agent limits.",
+  "description": "Prevents releasing Sales Orders exceeding the Shipping Agent maximum gross weight, with VIP Customer exemption and extensibility events.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "29.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "18.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
