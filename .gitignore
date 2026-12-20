@@ -3,6 +3,7 @@
 **/.alpackages/
 **/.alcache/
 **/.snapshots/
+**/.coverage/
 
 # Developer-specific VS Code config (NEVER commit tenant GUID!)
 **/.vscode/launch.json

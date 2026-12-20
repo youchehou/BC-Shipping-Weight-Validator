@@ -3,6 +3,10 @@
     {
       "name": "App (Main Extension)",
       "path": "app"
+    },
+    {
+      "name": "Test (Test Extension)",
+      "path": "test"
     }
   ],
   "settings": {}

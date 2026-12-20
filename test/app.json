@@ -1,0 +1,39 @@
+{
+  "id": "a9c4e8f1-3b7d-4f2a-9e6c-1d8b5a4f7c2e",
+  "name": "BC Shipping Weight Validator Test",
+  "publisher": "Youchehou Ngouh",
+  "version": "1.0.0.0",
+  "brief": "Autonomous ATDD unit tests for BC Shipping Weight Validator.",
+  "description": "Unit tests covering standard weight limits, actionable error blocking, VIP exemption, and unlimited shipping agents.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "9d149445-bd35-442c-9f2c-8f9ce95cb720",
+      "name": "BC Shipping Weight Validator",
+      "publisher": "Youchehou Ngouh",
+      "version": "1.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "29.0.0.0",
+  "idRanges": [
+    {
+      "from": 50150,
+      "to": 50199
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "18.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
